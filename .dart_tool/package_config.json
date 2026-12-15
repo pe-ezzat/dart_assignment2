@@ -281,10 +281,10 @@
       "name": "dart_assignment2",
       "rootUri": "../",
       "packageUri": "lib/",
-      "languageVersion": "2.18"
+      "languageVersion": "2.8"
     }
   ],
-  "generated": "2026-12-15T09:49:10.512325Z",
+  "generated": "2026-12-15T09:51:31.520222Z",
   "generator": "pub",
   "generatorVersion": "2.18.4"
 }
